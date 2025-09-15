@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Présentation : La RS11</title>
+
+    <meta property="og:title" content="Présentation : La RS11">
+    <meta property="og:description" content="Découvrez la RS11, une variété hybride équilibrée aux saveurs fruitées et aux effets relaxants.">
+    <meta property="og:image" content="https://placehold.co/1200x630/4ade80/1e293b?text=RS11">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .slide {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .slide.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .progress-bar-fill {
+            transition: width 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="w-full max-w-4xl bg-white rounded-2xl shadow-2xl overflow-hidden">
+        <div class="p-4 bg-gray-50 border-b border-gray-200">
+            <div class="w-full bg-gray-200 rounded-full h-2.5">
+                <div id="progressBar" class="bg-green-500 h-2.5 rounded-full progress-bar-fill" style="width: 0%;"></div>
+            </div>
+        </div>
+
+        <div id="presentation-container" class="p-8 md:p-12 min-h-[500px] md:min-h-[550px] flex flex-col justify-center">
+
+            <div class="slide active">
+                <div class="text-center">
+                    <div class="inline-block bg-green-100 text-green-800 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+                        Présentation de Variété
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-4">La RS11</h1>
+                    <p class="text-lg md:text-xl text-gray-600">Un hybride équilibré et fruité</p>
+                    <img src="https://placehold.co/600x300/4ade80/1e293b?text=RS11" alt="Image de RS11" class="mx-auto mt-8 rounded-lg shadow-lg">
+                </div>
+            </div>
+
+            <div class="slide">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">1. Qu'est-ce que la RS11 ?</h2>
+                <ul class="space-y-4 text-gray-700 text-lg">
+                    <li class="flex items-start"><i data-lucide="sun" class="w-6 h-6 mr-3 text-green-500 flex-shrink-0 mt-1"></i><span><strong class="font-semibold text-gray-900">Une variété hybride moderne :</strong> Fruit d'une sélection rigoureuse.</span></li>
+                    <li class="flex items-start"><i data-lucide="dna" class="w-6 h-6 mr-3 text-green-500 flex-shrink-0 mt-1"></i><span><strong class="font-semibold text-gray-900">Génétique :</strong> Croisement complexe de Black Sherbet, Super Lemon Cherry et de Gelato.</span></li>
+                    <li class="flex items-start"><i data-lucide="bar-chart-3" class="w-6 h-6 mr-3 text-green-500 flex-shrink-0 mt-1"></i><span><strong class="font-semibold text-gray-900">Dominance :</strong> Hybride équilibré (environ 50% Sativa / 50% Indica).</span></li>
+                    <li class="flex items-start"><i data-lucide="activity" class="w-6 h-6 mr-3 text-green-500 flex-shrink-0 mt-1"></i><span><strong class="font-semibold text-gray-900">Teneur en THC :</strong> Taux modéré à élevé (entre 20% et 24%).</span></li>
+                </ul>
+            </div>
+
+            <div class="slide">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">2. Profil Aromatique : Un arc-en-ciel fruité</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4 flex items-center"><i data-lucide="apple" class="w-7 h-7 mr-2 text-green-500"></i>Goût</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-center"><i data-lucide="dot" class="w-5 h-5 mr-2 text-green-400"></i><strong>Fruits Tropicaux :</strong> Des notes intenses de mangue, d'ananas et de baies.</li>
+                            <li class="flex items-center"><i data-lucide="dot" class="w-5 h-5 mr-2 text-green-400"></i><strong>Sucré & Crémeux :</strong> Une douceur fruitée avec une touche crémeuse et onctueuse.</li>
+                            <li class="flex items-center"><i data-lucide="dot" class="w-5 h-5 mr-2 text-green-400"></i><strong>Arrière-goût :</strong> Des nuances subtiles d'agrumes et de pin.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4 flex items-center"><i data-lucide="wind" class="w-7 h-7 mr-2 text-green-500"></i>Odeur</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-center"><i data-lucide="dot" class="w-5 h-5 mr-2 text-green-400"></i><strong>Parfum fruité puissant :</strong> Un arôme complexe et enivrant de fruits et de bonbons.</li>
+                            <li class="flex items-center"><i data-lucide="dot" class="w-5 h-5 mr-2 text-green-400"></i><strong>Notes de gaz & terreuses :</strong> Des arômes de diesel et de terre qui ajoutent à la complexité.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">3. Les Effets : Détente et Sérénité</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-green-50 p-6 rounded-lg">
+                        <h3 class="text-2xl font-semibold text-green-900 mb-3 flex items-center"><i data-lucide="brain-circuit" class="w-7 h-7 mr-2"></i>Cérébraux (Sativa)</h3>
+                        <p class="text-green-800">Une euphorie douce et un sentiment de calme mental, sans l'énergie écrasante d'une pure Sativa. Idéale pour se détendre l'esprit.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3 flex items-center"><i data-lucide="body" class="w-7 h-7 mr-2"></i>Corporels (Indica)</h3>
+                        <p class="text-gray-700">La RS11 offre une relaxation profonde qui se propage dans tout le corps, apaisant les tensions et favorisant la sérénité physique.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">4. Bienfaits Potentiels</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex items-center bg-gray-50 p-4 rounded-lg"><i data-lucide="shield-off" class="w-8 h-8 mr-4 text-green-500"></i><div><h4 class="font-semibold text-gray-900">Soulagement du Stress & Anxiété</h4><p class="text-gray-600 text-sm">Ses effets relaxants peuvent aider à apaiser l'anxiété et les pensées négatives.</p></div></div>
+                    <div class="flex items-center bg-gray-50 p-4 rounded-lg"><i data-lucide="droplets" class="w-8 h-8 mr-4 text-green-500"></i><div><h4 class="font-semibold text-gray-900">Soulagement des Douleurs</h4><p class="text-gray-600 text-sm">Souvent utilisée pour ses propriétés apaisantes sur les douleurs chroniques et l'inflammation.</p></div></div>
+                    <div class="flex items-center bg-gray-50 p-4 rounded-lg"><i data-lucide="bed" class="w-8 h-8 mr-4 text-green-500"></i><div><h4 class="font-semibold text-gray-900">Aide au Sommeil</h4><p class="text-gray-600 text-sm">La relaxation qu'elle procure en fait une excellente aide pour s'endormir.</p></div></div>
+                    <div class="flex items-center bg-gray-50 p-4 rounded-lg"><i data-lucide="utensils" class="w-8 h-8 mr-4 text-green-500"></i><div><h4 class="font-semibold text-gray-900">Stimulation de l'Appétit</h4><p class="text-gray-600 text-sm">Peut être efficace pour stimuler l'envie de manger et aider les nausées.</p></div></div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">5. Pourquoi est-elle si Spéciale ?</h2>
+                <div class="text-center max-w-2xl mx-auto">
+                    <p class="text-lg text-gray-700 mb-6">
+                        La RS11 est une variété appréciée pour son profil de saveur complexe et son équilibre parfait entre euphorie mentale et relaxation physique. C'est un choix idéal pour ceux qui recherchent la sérénité.
+                    </p>
+                    <div class="flex justify-center space-x-4">
+                        <span class="bg-green-100 text-green-800 px-4 py-2 rounded-full font-medium">Hybride Équilibré</span>
+                        <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Saveurs Fruitées Uniques</span>
+                        <span class="bg-green-100 text-green-800 px-4 py-2 rounded-full font-medium">Détente et Sérénité</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="p-4 bg-gray-50 border-t border-gray-200 flex justify-between items-center">
+            <button id="prevBtn" class="bg-gray-300 text-gray-800 font-bold py-2 px-4 rounded-lg hover:bg-gray-400 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center">
+                <i data-lucide="arrow-left" class="w-5 h-5 mr-2"></i> Précédent
+            </button>
+            <span id="slideCounter" class="text-sm text-gray-600 font-medium">1 / 6</span>
+            <button id="nextBtn" class="bg-green-500 text-white font-bold py-2 px-4 rounded-lg hover:bg-green-600 transition-colors flex items-center">
+                Suivant <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+
+            const slides = document.querySelectorAll('.slide');
+            const nextBtn = document.getElementById('nextBtn');
+            const prevBtn = document.getElementById('prevBtn');
+            const progressBar = document.getElementById('progressBar');
+            const slideCounter = document.getElementById('slideCounter');
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+
+            function showSlide(index) {
+                slides.forEach((slide, i) => {
+                    slide.classList.toggle('active', i === index);
+                });
+                
+                const progressPercentage = ((index + 1) / totalSlides) * 100;
+                progressBar.style.width = `${progressPercentage}%`;
+
+                slideCounter.textContent = `${index + 1} / ${totalSlides}`;
+                
+                prevBtn.disabled = index === 0;
+                nextBtn.disabled = index === totalSlides - 1;
+
+                if (index === totalSlides - 1) {
+                    nextBtn.innerHTML = 'Terminer <i data-lucide="check-circle" class="w-5 h-5 ml-2"></i>';
+                } else {
+                    nextBtn.innerHTML = 'Suivant <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>';
+                }
+                lucide.createIcons();
+            }
+
+            nextBtn.addEventListener('click', () => {
+                if (currentSlide < totalSlides - 1) {
+                    currentSlide++;
+                    showSlide(currentSlide);
+                }
+            });
+
+            prevBtn.addEventListener('click', () => {
+                if (currentSlide > 0) {
+                    currentSlide--;
+                    showSlide(currentSlide);
+                }
+            });
+
+            showSlide(currentSlide);
+        });
+    </script>
+</body>
+</html>
